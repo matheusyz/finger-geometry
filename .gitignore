@@ -1,0 +1,18 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.dotnet_home/
+
+# Node / Vite
+src/frontend/node_modules/
+src/frontend/dist/
+src/FingerGeometry.Desktop/wwwroot/
+*.tsbuildinfo
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log

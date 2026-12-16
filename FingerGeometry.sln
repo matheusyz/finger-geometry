@@ -1,0 +1,31 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FingerGeometry.Core", "src\FingerGeometry.Core\FingerGeometry.Core.csproj", "{7E4A19C3-8B5D-4F21-9A63-1D8E4C72B504}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FingerGeometry.Desktop", "src\FingerGeometry.Desktop\FingerGeometry.Desktop.csproj", "{3C91F0B8-62D4-4A7E-B315-8F29A6D4E112}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FingerGeometry.Core.Tests", "tests\FingerGeometry.Core.Tests\FingerGeometry.Core.Tests.csproj", "{D46B82E1-19A7-4C53-8E09-6A4F7B20C831}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7E4A19C3-8B5D-4F21-9A63-1D8E4C72B504}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7E4A19C3-8B5D-4F21-9A63-1D8E4C72B504}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7E4A19C3-8B5D-4F21-9A63-1D8E4C72B504}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7E4A19C3-8B5D-4F21-9A63-1D8E4C72B504}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C91F0B8-62D4-4A7E-B315-8F29A6D4E112}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C91F0B8-62D4-4A7E-B315-8F29A6D4E112}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C91F0B8-62D4-4A7E-B315-8F29A6D4E112}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C91F0B8-62D4-4A7E-B315-8F29A6D4E112}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D46B82E1-19A7-4C53-8E09-6A4F7B20C831}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D46B82E1-19A7-4C53-8E09-6A4F7B20C831}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D46B82E1-19A7-4C53-8E09-6A4F7B20C831}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D46B82E1-19A7-4C53-8E09-6A4F7B20C831}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
